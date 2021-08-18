@@ -27,8 +27,11 @@ Cara install:
 2. Cari **live server**.
 3. Install **live server**.
 
-Untuk menggunakan ekstensi ini, klik tombol **Go Live** di bagian bawah VSCode:
+Untuk menggunakan ekstensi ini terdapat dua cara, yaitu:
+1. klik tombol **Go Live** di bagian bawah VSCode:
 ![Jalankan live server](https://github.com/ritwickdey/vscode-live-server/raw/master/images/Screenshot/vscode-live-server-statusbar-3.jpg)  
+2. Buka file HTML, klik kanan pada editor, lalu klik **Open with Live Server**.
+![Jalankan live server 2](https://github.com/ritwickdey/vscode-live-server/raw/master/images/Screenshot/vscode-live-server-editor-menu-3.jpg)
 
 ## Fitur VSCode
 ### 1. Edit lebih dari satu line secara bersamaan
