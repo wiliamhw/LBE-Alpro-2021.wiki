@@ -163,3 +163,17 @@ Elemen ini digunakan untuk membuat tabel pada halaman website. Elemen ini terdir
      <td>Boge</td>
   </tr>
 </table>
+
+### Form dan Input
+Elemen `<form>` digunakan untuk mengambil satu atau lebih input dari pengguna website. Input ini umumnya akan dikirim ke server untuk pemrosesan lebih lanjut. Elemen `<input>` merupakan elemen dimana pengguna website bisa memasukkan input. Elemen `<input>` memiliki atribut `type` yang menentukan jenis elemen `<input>` yang akan ditampilkan.
+```
+<form action="#" method="post">
+  <input type="text">
+  <input type="password">
+  <input type="radio">mahasiswa
+  <input type="checkbox">
+  <input type="submit">
+  <input type="button">
+</form>
+```
+Info lebih lanjut mengenai form dapat dilihat di web berikut: [Link](https://www.w3schools.com/html/html_forms.asp)
