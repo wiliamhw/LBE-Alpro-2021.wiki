@@ -165,9 +165,11 @@ Elemen ini digunakan untuk membuat tabel pada halaman website. Elemen ini terdir
 </table>
 
 ### Form dan Input
-Elemen `<form>` digunakan untuk mengambil satu atau lebih input dari pengguna website. Input ini umumnya akan dikirim ke server untuk pemrosesan lebih lanjut. Elemen `<input>` merupakan elemen dimana pengguna website bisa memasukkan input. Elemen `<input>` memiliki atribut `type` yang menentukan jenis elemen `<input>` yang akan ditampilkan.
+Elemen `<form>` digunakan untuk mengambil satu atau lebih input dari pengguna website. Input ini umumnya akan dikirim ke server untuk pemrosesan lebih lanjut. Elemen ini mempunyai dua atribut, yaitu `action` dan `method`. Atribut `action` berisi alamat file pada server yang akan menerima data tersebut. Atribut `method` berisi metode pengiriman *request* HTTP, yang biasanya berupa `POST`. Metode ini tidak akan dibahas pada LBE karena sudah melampaui materi yang akan diajarkan.
+
+Elemen `<input>` merupakan elemen dimana pengguna website bisa memasukkan input. Elemen `<input>` memiliki atribut `type` yang menentukan jenis elemen `<input>` yang akan ditampilkan.
 ```
-<form action="#" method="post">
+<form action="./action.php" method="POST">
   <input type="text">
   <input type="password">
   <input type="radio">mahasiswa
