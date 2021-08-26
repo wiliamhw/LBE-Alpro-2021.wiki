@@ -62,3 +62,19 @@ Inline CSS juga tidak efisien dikarenakan bisa membuat file HTML kita penuh deng
 ```
 
 <img src="https://www.kursuswebsite.org/wp-content/uploads/2016/03/inline.png">
+
+## Syntax CSS ##
+<img src="https://dhirajkumarsingh.files.wordpress.com/2012/05/css-structure-anatomy.png">
+
+# CSS Selectors #
+Selektor adalah kata kunci dan simbol yang digunakan pada CSS untuk menyeleksi atau memilih elemen HTML.
+
+Ada 5 macam selector penting yaitu: 
+* Selector Universal 
+Selector universal biasa disimbolkan dengan `*`. Biasa digunakan untuk melakukan reset padding dan margin, dan akan terimplementasikan ke semua elemen pada HTML. 
+
+* Selektor Tag
+* Selektor Class
+* Selektor ID
+* Selektor Atribut
+
