@@ -5,7 +5,7 @@ Modul Pelatihan
     * [HTML](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/HTML)
     * [Ekstensi VS Code](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/Ekstensi-dan-Fitur-VSCode)
 2. CSS & VCS
-    * [CSS](#)
+    * [CSS](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/CSS)
     * [VCS](#)
 3. JS & Chrome Dev Tools
     * [JS](#)
