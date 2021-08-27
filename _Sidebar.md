@@ -9,4 +9,4 @@ Modul Pelatihan
     * [VCS](#)
 3. JS & Chrome Dev Tools
     * [JS](#)
-    * [Chrome Dev Tools](#)
+    * [Chrome Dev Tools](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/Chrome-Dev-Tools)
