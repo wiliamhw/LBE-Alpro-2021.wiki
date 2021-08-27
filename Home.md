@@ -1,5 +1,5 @@
 ## Modul LBE Alpro 2021
-**Modul LBE Alpro 2021** ini ddibuat untuk menunjang pembelajaran selama kegiatan LBE Alpro 2021.  
+**Modul LBE Alpro 2021** ini dibuat untuk menunjang pembelajaran selama kegiatan LBE Alpro 2021.  
 
 ### Software yang akan digunakan
 
