@@ -8,5 +8,5 @@ Modul Pelatihan
     * [CSS](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/CSS)
     * [VCS](#)
 3. JS & Chrome Dev Tools
-    * [JS](#)
+    * [JS](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/JS)
     * [Chrome Dev Tools](https://github.com/wiliamhw/LBE-Alpro-2021/wiki/Chrome-Dev-Tools)
