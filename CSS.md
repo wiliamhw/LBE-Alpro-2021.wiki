@@ -248,7 +248,7 @@ Margin adalah jarak luar dari objek, jadi jarak 1 obyek dengan objek lainnya itu
 Padding adalah jarak dalam dari objek, jadi didalam obyek pasti memiliki content, nah jarak dari border obyek dan content itu diatur pada padding.
 
 Ada beberapa cara untuk mengimplementasikan padding/margin pada CSS. 
-** 1. Jika properti padding memiliki empat nilai **
+**1. Jika properti padding memiliki empat nilai**
 ```css
 div {
   padding: 25px 50px 75px 100px;
@@ -262,7 +262,7 @@ padding kiri adalah 100px
 
 Cara menghafal yang lebih mudah yaitu ***sesuai arah jarum jam***.
 
-** 2. Jika properti padding memiliki tiga nilai**
+**2. Jika properti padding memiliki tiga nilai**
 ```css
 div {
   padding: 25px 50px 75px;
@@ -273,7 +273,7 @@ padding atas adalah 25px
 padding kanan dan kiri adalah 50px 
 padding bawah adalah 75px
 
-** 3. Jika properti padding memiliki dua nilai**
+**3. Jika properti padding memiliki dua nilai**
 ```css
 div {
   padding: 25px 50px;
@@ -285,7 +285,7 @@ padding atas dan bawah adalah 25px
 padding kanan dan kiri adalah 50px 
 
 
-** 4. Jika properti padding memiliki satu nilai**
+**4. Jika properti padding memiliki satu nilai**
 ```css
 div {
   padding: 25px;
