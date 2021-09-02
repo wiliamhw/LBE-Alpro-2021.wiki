@@ -247,7 +247,7 @@ div {
 Margin adalah jarak luar dari objek, jadi jarak 1 obyek dengan objek lainnya itu diatur pada margin, margin di hitung dari border ke sisi luar.
 Padding adalah jarak dalam dari objek, jadi didalam obyek pasti memiliki content, nah jarak dari border obyek dan content itu diatur pada padding.
 
-Ada beberapa cara untuk mengimplementasikan padding/margin pada CSS. 
+Ada beberapa cara untuk mengimplementasikan padding/margin pada CSS. <br>
 **1. Jika properti padding memiliki empat nilai**
 ```css
 div {
