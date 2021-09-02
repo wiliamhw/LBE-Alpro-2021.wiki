@@ -64,7 +64,16 @@ Inline CSS juga tidak efisien dikarenakan bisa membuat file HTML kita penuh deng
 <img src="https://www.kursuswebsite.org/wp-content/uploads/2016/03/inline.png">
 
 ## Syntax CSS ##
-<img src="https://dhirajkumarsingh.files.wordpress.com/2012/05/css-structure-anatomy.png">
+<img src="https://dhirajkumarsingh.files.wordpress.com/2012/05/css-structure-anatomy.png">\
+
+## CSS Properties ##
+
+Property CSS adalah jenis style, atau elemen apa yang akan diubah dari sebuah tag HTML. CSS memiliki puluhan property yang dapat digunakan agar menampilkan hasil akhir yang kita inginkan. Hampir semua property dalam CSS dapat dipakai untuk seluruh selector.
+
+Property umum yang digunakan dalam CSS dapat dilihat di: 
+[Link 1](https://www.tutorialrepublic.com/css-reference/css3-properties.php)
+[Link 2](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference)
+
 
 ## CSS Comments ##
 
@@ -90,11 +99,76 @@ Selektor adalah kata kunci dan simbol yang digunakan pada CSS untuk menyeleksi a
 Ada 5 macam selector penting yaitu: 
 * Selector Universal 
 Selector universal biasa disimbolkan dengan `*`. Biasa digunakan untuk melakukan reset padding dan margin, dan akan terimplementasikan ke semua elemen pada HTML. 
-
+```css
+* {
+    border: 1px solid grey;
+}
+```
 * Selektor Tag
+Selektor tag biasa digunakan untuk memilih elemen berdasarkan nama tag. 
+```css
+p {
+    color: blue;
+}
+```
+Artinya semua elemen dengan tag `<p>` pada file HTML, warnanya akan berubah menjadi biru. 
+
 * Selektor Class
+Selektor class adalah selektor yang memilih elemen berdasarkan nama class yang diberikan pada HTML. Selektor class dibuat dengan tanda titik di depannya.
+
+Misal pada file HTML tertulis
+```html
+<p>Saya sedang belajar <b class="pink">LBE</b></p>
+```
+
+dan di CSS tertulis: 
+```css
+.pink {
+  color: white;
+  background: pink;
+  padding: 5px;
+}
+```
+Maka kata LBE yang terdapat pada class "pink" akan berubah sesuai dengan CSS yang telah diberikan. 
+
 * Selektor ID
+Selector universal biasa disimbolkan dengan `#`. Selektor ID hampir sama dengan class. Bedanya, ID bersifat unik. Hanya boleh digunakan oleh satu elemen saja.
+
+Misal pada file HTML tertulis
+```html
+<header id="header">
+    <h1>Selamat Datang di Website Saya</h1>
+</header>
+```
+
+dan di CSS tertulis: 
+```css
+#header {
+    color: pink;
+}
+```
+Maka tag yang berisikan "Selamat Datang di Website Saya" yang terdapat pada id "header" akan berubah sesuai dengan CSS yang telah diberikan. 
+
 * Selektor Atribut
+Selektor atribut adalah selektor yang memilik elemen berdasarkan atribut. Selektor ini hampir sama seperti selektor Tag.
+
+Misal pada file HTML tertulis
+```html
+<input type="text" placeholder="ketik sesuatu..." />
+```
+
+dan di CSS tertulis: 
+```css
+input[type=text] {
+    background: none;
+    color: cyan;
+    padding: 10px;
+    border: 1px solid cyan;
+}
+```
+Maka semua elemen `<input>` yang memiliki atribut `type='text'` akan berganti sesuai CSS yang telah diberikan. 
+
+### Untuk selector-selector yang lain bisa dilihat di [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp) ###
 
 ## CSS Units ##
 
@@ -166,3 +240,56 @@ div {
 }
 
 ```
+ ## CSS Padding & Margin ##
+<img src="https://www.warungbelajar.com/wp-content/uploads/2017/08/ilustrasi_margin_padding_css.gif">
+
+**Apakah yang membedakan margin dan padding?**
+Margin adalah jarak luar dari objek, jadi jarak 1 obyek dengan objek lainnya itu diatur pada margin, margin di hitung dari border ke sisi luar.
+Padding adalah jarak dalam dari objek, jadi didalam obyek pasti memiliki content, nah jarak dari border obyek dan content itu diatur pada padding.
+
+Ada beberapa cara untuk mengimplementasikan padding/margin pada CSS. 
+** 1. Jika properti padding memiliki empat nilai **
+```css
+div {
+  padding: 25px 50px 75px 100px;
+}
+```
+Yang berarti: 
+padding atas adalah 25px
+padding kanan adalah 50px 
+padding bawah adalah 75px
+padding kiri adalah 100px
+
+Cara menghafal yang lebih mudah yaitu ***sesuai arah jarum jam***.
+
+** 2. Jika properti padding memiliki tiga nilai**
+```css
+div {
+  padding: 25px 50px 75px;
+}
+```
+Yang berarti: 
+padding atas adalah 25px
+padding kanan dan kiri adalah 50px 
+padding bawah adalah 75px
+
+** 3. Jika properti padding memiliki dua nilai**
+```css
+div {
+  padding: 25px 50px;
+}
+```
+
+Yang berarti: 
+padding atas dan bawah adalah 25px
+padding kanan dan kiri adalah 50px 
+
+
+** 4. Jika properti padding memiliki satu nilai**
+```css
+div {
+  padding: 25px;
+}
+```
+Yang berarti keempat sesisi memiliki padding 25px. 
+
