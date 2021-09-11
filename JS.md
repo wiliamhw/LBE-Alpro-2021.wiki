@@ -205,7 +205,7 @@ Pada JavaScript juga ada fungsi yang bernama _arrow function_ sejak ES6 yang tid
 
 DOM adalah JavaScript `object` yang merepresentasikan elemen-elemen HTML.
 
-![Contoh DOM](https://raw.githubusercontent.com/wiliamhw/LBE-Alpro-2021/modul-3/img/dom.webp)
+![Contoh DOM](https://raw.githubusercontent.com/wiliamhw/LBE-Alpro-2021/modul-3/images/dom.webp)
 
 ### Akses DOM
 
