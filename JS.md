@@ -35,7 +35,7 @@ Secara sederhana, HTML dan CSS saja belum tentu cukup untuk memenuhi kebutuhan p
 
 JavaScript bekerja dengan sebuah/beberapa script yang dimuat di HTML lalu dieksekusi _line-by-line_ oleh browser atau JS Runtime (NodeJS). Dalam kasus pengembangan front-end, JavaScript dieksekusi oleh browser. JavaScript menjadi spesial karena dapat mengubah apa yang ditampilkan di layar menyesuaikan dengan kebutuhan walaupun laman telah dimuat. Hal itu dapat diwujudkan oleh [_Document Object Model (DOM)_](#document-object-model-dom) yang akan dijelaskan di bawah.
 
-![Ilustrasi cara kerja JavaScript](https://raw.githubusercontent.com/wiliamhw/LBE-Alpro-2021/modul-3/img/javascript-process.webp)
+![Ilustrasi cara kerja JavaScript](https://raw.githubusercontent.com/wiliamhw/LBE-Alpro-2021/modul-3/images/javascript-process.webp)
 
 ## Cara Menggunakan JavaScript
 
